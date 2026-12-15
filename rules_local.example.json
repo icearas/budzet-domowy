@@ -1,0 +1,8 @@
+{
+  "_opis": "Skopiuj do data/rules_local.json i wpisz własnych kontrahentów. Klucz = fragment nazwy kontrahenta lub opisu (bez rozróżniania wielkości liter), wartość = nazwa podkategorii (opcjonalnie 'podkategoria@grupa' i rodzaj). Plik w data/ nie trafia do gita.",
+  "jan kowalski ul.przykładowa": ["między kontami", "transfer"],
+  "nazwa pracodawcy sp. z o.o.": ["wypłata", "income"],
+  "właściciel garażu": "czynsz",
+  "przedszkole słoneczko": "żłobek",
+  "500600700": "telefon"
+}

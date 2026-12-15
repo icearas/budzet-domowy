@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/
+*.db
+*.db-wal
+*.db-shm
+.secret
+tests/fixtures/
+.DS_Store
+
+# dane finansowe: nigdy do repo
+*.csv
+*.xlsx
+*.xls
+*.numbers/
+*.numbers
+*.pdf
+.env
+*.bundle
